@@ -1,0 +1,38 @@
+{
+  "schema": {
+    "type": "struct",
+    "name": "dbserver1.public.orders.Envelope",
+    "version": 1
+  },
+  "payload": {
+    "before": {
+      "order_id": "e481f51cbdc54678b7cc49136f2d6af7",
+      "customer_id": "9ef432eb6251297304e76186b10a928d",
+      "order_status": "shipped",
+      "order_purchase_timestamp": "2017-10-02 10:56:33",
+      "order_delivered_customer_date": null,
+      "updated_at": 1507050000000
+    },
+    "after": {
+      "order_id": "e481f51cbdc54678b7cc49136f2d6af7",
+      "customer_id": "9ef432eb6251297304e76186b10a928d",
+      "order_status": "delivered",
+      "order_purchase_timestamp": "2017-10-02 10:56:33",
+      "order_delivered_customer_date": "2017-10-10 21:25:13",
+      "updated_at": 1507670713000
+    },
+    "source": {
+      "version": "2.5.0.Final",
+      "connector": "postgresql",
+      "name": "dbserver1",
+      "ts_ms": 1507670714000,
+      "db": "production_orders",
+      "schema": "public",
+      "table": "orders",
+      "txId": 54891,
+      "lsn": 24891048128
+    },
+    "op": "u",
+    "ts_ms": 1507670714150
+  }
+}
